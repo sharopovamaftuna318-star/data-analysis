@@ -20,3 +20,6 @@ colab.research.google.com → **File → Open notebook → GitHub** → shu repo
 
 ## Kutubxonalar
 `pandas`, `numpy`, `matplotlib`, `seaborn`, `missingno`, `openpyxl`, `pyarrow`, `requests`
+
+## Muallif
+Sharopova Maftuna — [GitHub profil](https://github.com/sharopovamaftuna318-star)
